@@ -3,6 +3,22 @@
 Trabalho do grupo 10: Merge Sort sequencial e paralelo para vetores de `byte`.
 O codigo, os resultados experimentais e as evidencias de execucao estao incluidos.
 
+## Atividade 2 — primeira entrega
+
+A [documentacao da etapa 1](docs/ATIVIDADE2-ETAPA1.md) descreve o servidor TCP,
+o protocolo de mensagens e o cliente inicial para um servidor. A distribuicao
+entre varias maquinas e o particionamento proporcional ficam para a etapa 2.
+
+Depois de compilar, execute em dois terminais:
+
+```bash
+java -cp target/classes br.edu.grupo10.app.ProgramaServidor 5000
+java -cp target/classes br.edu.grupo10.app.ProgramaCliente 127.0.0.1 5000
+```
+
+Digite `DESATIVAR` no terminal do servidor para encerra-lo.
+Para verificar a entrega: `mvn verify` e `python3 scripts/testar_distribuido.py`.
+
 ## O que ja funciona
 
 - Merge Sort sequencial recursivo;

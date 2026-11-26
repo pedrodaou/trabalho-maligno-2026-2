@@ -1,0 +1,26 @@
+Registro da primeira entrega da atividade 2
+Data do registro: 2026-11-26T08:54:35.224686-03:00
+Comando: python3 trabalho/scripts/testar_distribuido.py
+Codigo de saida: 0
+
+OK 01: ordenacao manual em processos separados
+OK 02: validacao de tamanho, byte, modo e intervalo; limites e repetidos
+OK 03: preenchimento aleatorio e resultado completo de 50.000 elementos
+OK 04: vetor unitario e opcao de nao exibir
+OK 05: EOF do cliente retorna falha explicita
+OK 06: comando desconhecido preserva servidor
+OK 07: DESATIVAR encerra servidor ocioso
+OK 08: conexao recusada retorna falha
+OK 09: argumentos invalidos: ProgramaCliente []
+OK 10: argumentos invalidos: ProgramaCliente ['127.0.0.1', 'abc']
+OK 11: argumentos invalidos: ProgramaCliente ['127.0.0.1', 0]
+OK 12: argumentos invalidos: ProgramaServidor []
+OK 13: argumentos invalidos: ProgramaServidor ['abc']
+OK 14: argumentos invalidos: ProgramaServidor [-1]
+OK 15: regra de CPU da atividade 1 preservada
+OK 16: servidor iniciou sessao sem cabecalho do cliente
+OK 17: DESATIVAR desbloqueia supervisora aguardando cabecalho
+OK 18: EOF apos ordenacao fecha sessao do cliente
+OK 19: nova sessao funciona apos falha do cliente
+OK 20: EOF da console encerra servidor
+20 verificacoes E2E aprovadas.

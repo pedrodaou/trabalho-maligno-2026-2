@@ -8,10 +8,14 @@ final class ConsoleVetores {
     }
 
     static byte[] lerVetor(Teclado teclado) {
+        return lerVetor(teclado, Integer.MAX_VALUE);
+    }
+
+    static byte[] lerVetor(Teclado teclado, int limite) {
         int tamanho = teclado.lerInteiro(
-                "Quantidade de elementos (maior que zero): ",
-                valor -> valor > 0,
-                "Informe um numero inteiro maior que zero.");
+                "Quantidade de elementos (1 a " + limite + "): ",
+                valor -> valor > 0 && valor <= limite,
+                "Informe um numero inteiro entre 1 e " + limite + ".");
 
         int modo = teclado.lerInteiro(
                 "Preenchimento: 1 - manual | 2 - aleatorio: ",
