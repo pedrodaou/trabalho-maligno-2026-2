@@ -1,5 +1,22 @@
 # Checklist de entrega
 
+## Atividade 2 — entrega final
+
+- [x] Cliente com varios pares de host e porta nos argumentos.
+- [x] Consulta de capacidade real das threads ordenadoras de cada servidor.
+- [x] Particionamento proporcional e ordenacao simultanea nas maquinas servidoras.
+- [x] Rodadas de mergeamento remoto ate restar um vetor.
+- [x] Aceitadora e supervisora, `join()`, sessao exclusiva e comando `DESATIVAR`.
+- [x] Validacao do resultado e encerramento das conexoes em caso de falha.
+- [x] 49 testes JUnit e 49 verificacoes E2E (20 anteriores e 29 multisservidor).
+- [x] Regressao dos 13 cenarios anteriores e dos sete cenarios do `test_all.sh`.
+
+Instrucoes e registros: [segunda etapa](ATIVIDADE2-ETAPA2.md).
+Os E2E usam JVMs separadas no mesmo host. A demonstracao presencial entre
+maquinas diferentes e o envio ao ambiente da disciplina cabem a equipe.
+
+## Atividade 1 — checklist original
+
 ## Incluido no projeto e no pacote
 
 - [x] Codigo Java: MergeSort, ParallelMergeSort, ProgramaSequencial, ProgramaParalelo,

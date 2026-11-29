@@ -42,9 +42,9 @@ def conferir(condicao, descricao):
 
 
 class ServidorProcesso:
-    def __init__(self):
+    def __init__(self, opcoes=()):
         self.nome = "ppd-e2e-" + uuid.uuid4().hex[:12]
-        self.processo = subprocess.Popen(comando("ProgramaServidor", [0], nome=self.nome),
+        self.processo = subprocess.Popen(comando("ProgramaServidor", [0], opcoes=opcoes, nome=self.nome),
                                          cwd=ROOT, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                          stderr=subprocess.STDOUT, text=True, bufsize=1)
         self.linhas = queue.Queue()
@@ -88,8 +88,8 @@ class ServidorProcesso:
 
 
 @contextlib.contextmanager
-def servidor():
-    processo = ServidorProcesso()
+def servidor(opcoes=()):
+    processo = ServidorProcesso(opcoes)
     try:
         linha = processo.esperar("Servidor ouvindo na porta ")
         porta = int(linha.rsplit(" ", 1)[1])

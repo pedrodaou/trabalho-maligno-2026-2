@@ -1,5 +1,8 @@
 # Roteiro de demonstracao — grupo 10
 
+Para a atividade 2, siga o [roteiro do sistema distribuido](ATIVIDADE2-ETAPA2.md#demonstracao).
+O roteiro abaixo corresponde a atividade 1.
+
 ## Preparacao
 
 Use JDK 17 ou superior e uma maquina com pelo menos dois processadores visiveis

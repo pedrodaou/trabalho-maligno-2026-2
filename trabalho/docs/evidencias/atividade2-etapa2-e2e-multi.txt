@@ -1,0 +1,36 @@
+Registro da entrega final da atividade 2
+Data do registro: 2026-11-29T15:34:43.834821-03:00
+Comando: python3 trabalho/scripts/testar_multisservidor.py
+Codigo de saida: 0
+Ambiente: JDK 21, Maven 3.9.9; bytecode Java 17
+
+OK 01: ordenacao e merges completos com 2 servidores
+OK 02: distribuicao cobre todos os elementos em 2 servidores
+OK 03: capacidade consultada em cada JVM (2 servidores)
+OK 04: ordenacao e merges completos com 3 servidores
+OK 05: distribuicao cobre todos os elementos em 3 servidores
+OK 06: capacidade consultada em cada JVM (3 servidores)
+OK 07: proporcao exata 1:2:4
+OK 08: ordenacao e merges completos com 5 servidores
+OK 09: distribuicao cobre todos os elementos em 5 servidores
+OK 10: capacidade consultada em cada JVM (5 servidores)
+OK 11: unitario
+OK 12: partes vazias com mais servidores que elementos
+OK 13: menor que quantidade de servidores
+OK 14: todos iguais
+OK 15: limites e repetidos
+OK 16: 10.003 elementos contra referencia Python
+OK 17: um milhao de elementos aleatorios em cinco servidores
+OK 18: enderecos em ordem inversa e exibicao de intervalo
+OK 19: clientes concorrentes em ordens opostas terminam sem impasse
+OK 20: clientes concorrentes em ordens opostas terminam sem impasse
+OK 21: rejeicao de argumentos ou destinos duplicados
+OK 22: rejeicao de argumentos ou destinos duplicados
+OK 23: rejeicao de argumentos ou destinos duplicados
+OK 24: rejeicao de argumentos ou destinos duplicados
+OK 25: servidor indisponivel impede resultado parcial
+OK 26: conexoes liberadas apos falha parcial de conexao
+OK 27: DESATIVAR durante operacao distribuida retorna falha sem resultado parcial
+OK 28: outro servidor atende apos cancelamento distribuido
+OK 29: queda durante consulta de capacidade retorna falha
+29 verificacoes E2E multisservidor aprovadas.

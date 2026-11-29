@@ -7,6 +7,20 @@ import java.util.Objects;
 public abstract sealed class Comunicado implements Serializable {
     private static final long serialVersionUID = 1L;
 
+    public static final class ConsultarCapacidade extends Comunicado {
+        private static final long serialVersionUID = 1L;
+    }
+
+    public static final class Capacidade extends Comunicado {
+        private static final long serialVersionUID = 1L;
+        private final int threadsOrdenadoras;
+        public Capacidade(int threadsOrdenadoras) {
+            if (threadsOrdenadoras < 1) throw new IllegalArgumentException("Capacidade invalida.");
+            this.threadsOrdenadoras = threadsOrdenadoras;
+        }
+        public int threadsOrdenadoras() { return threadsOrdenadoras; }
+    }
+
     public static final class Ordenar extends Comunicado {
         private static final long serialVersionUID = 1L;
         private final byte[] vetor;

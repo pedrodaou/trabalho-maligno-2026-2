@@ -1,5 +1,8 @@
 # Atividade 2 — primeira entrega (26/11/2026)
 
+Registro historico da primeira entrega. A implementacao final e os testes de
+29/11 estao na [documentacao da segunda etapa](ATIVIDADE2-ETAPA2.md).
+
 ## Escopo desta entrega
 
 O enunciado pede que o progresso da aula seja entregue no mesmo dia e que o

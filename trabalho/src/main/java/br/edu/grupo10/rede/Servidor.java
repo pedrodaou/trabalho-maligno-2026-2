@@ -69,7 +69,9 @@ public final class Servidor implements AutoCloseable {
                 Comunicado mensagem = canal.receber();
                 if (mensagem instanceof Comunicado.Encerrar) return;
                 try {
-                    if (mensagem instanceof Comunicado.BuscarResultado) {
+                    if (mensagem instanceof Comunicado.ConsultarCapacidade) {
+                        canal.enviar(new Comunicado.Capacidade(ordenador.getQuantidadeThreadsOrdenadoras()));
+                    } else if (mensagem instanceof Comunicado.BuscarResultado) {
                         if (resultado == null) {
                             canal.enviar(new Comunicado.Erro("Nenhum resultado disponivel."));
                         } else {

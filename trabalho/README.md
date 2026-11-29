@@ -3,21 +3,31 @@
 Trabalho do grupo 10: Merge Sort sequencial e paralelo para vetores de `byte`.
 O codigo, os resultados experimentais e as evidencias de execucao estao incluidos.
 
-## Atividade 2 — primeira entrega
+## Atividade 2 — sistema distribuido completo
 
-A [documentacao da etapa 1](docs/ATIVIDADE2-ETAPA1.md) descreve o servidor TCP,
-o protocolo de mensagens e o cliente inicial para um servidor. A distribuicao
-entre varias maquinas e o particionamento proporcional ficam para a etapa 2.
+A [documentacao da entrega final](docs/ATIVIDADE2-ETAPA2.md) descreve a consulta
+de capacidade, a divisao proporcional do vetor, a ordenacao simultanea e as
+rodadas de mergeamento remoto. A [etapa 1](docs/ATIVIDADE2-ETAPA1.md) registra
+o escopo entregue em 26/11.
 
-Depois de compilar, execute em dois terminais:
+Depois de compilar, execute cada servidor em seu terminal e informe todos os
+pares de host e porta ao cliente (um unico servidor tambem e aceito):
 
 ```bash
 java -cp target/classes br.edu.grupo10.app.ProgramaServidor 5000
-java -cp target/classes br.edu.grupo10.app.ProgramaCliente 127.0.0.1 5000
+java -cp target/classes br.edu.grupo10.app.ProgramaServidor 5001
+java -cp target/classes br.edu.grupo10.app.ProgramaServidor 5002
+java -cp target/classes br.edu.grupo10.app.ProgramaCliente 127.0.0.1 5000 127.0.0.1 5001 127.0.0.1 5002
 ```
 
 Digite `DESATIVAR` no terminal do servidor para encerra-lo.
-Para verificar a entrega: `mvn verify` e `python3 scripts/testar_distribuido.py`.
+Para verificar a entrega:
+
+```bash
+mvn verify
+python3 scripts/testar_distribuido.py
+python3 scripts/testar_multisservidor.py
+```
 
 ## O que ja funciona
 

@@ -1,0 +1,155 @@
+Registro da entrega final da atividade 2
+Data do registro: 2026-11-29T15:34:43.834821-03:00
+Comando: bash test_all.sh em copia temporaria
+Codigo de saida: 0
+Ambiente: JDK 21, Maven 3.9.9; bytecode Java 17
+
+============================================================
+ 🚀 COMPILANDO O PROJETO E EXECUTANDO BATERIA COMPLETA DE TESTES
+============================================================
+✅ Compilação efetuada com sucesso!
+
+------------------------------------------------------------
+ 🧪 1. CENÁRIO: Entrada Pequena de Exemplo (7 Elementos - Manual)
+------------------------------------------------------------
+Quantidade de elementos (1 a 2147483647): Preenchimento: 1 - manual | 2 - aleatorio: Elemento [0] (-128 a 127): Elemento [1] (-128 a 127): Elemento [2] (-128 a 127): Elemento [3] (-128 a 127): Elemento [4] (-128 a 127): Elemento [5] (-128 a 127): Elemento [6] (-128 a 127): Processadores disponiveis: 16
+Threads ordenadoras: 15
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Iniciando 15 threads ordenadoras para 7 elementos.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 1: 7 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 2: 4 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 3: 2 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 4: 1 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Ordenacao paralela concluida.
+Tempo paralelo: 27.870 ms
+Exibicao: 1 - vetor todo | 2 - intervalo | 3 - nao exibir: [3, 9, 10, 27, 38, 43, 82]
+
+------------------------------------------------------------
+ 🧪 2. CENÁRIO: Vetor Pequeno (50 Elementos - Aleatório - Exibição Total)
+------------------------------------------------------------
+Quantidade de elementos (1 a 2147483647): Preenchimento: 1 - manual | 2 - aleatorio: Nov 29, 2026 3:32:48 PM br.edu.grupo10.app.ProgramaSequencial main
+INFO: Iniciando Merge Sort sequencial com 50 elementos.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.app.ProgramaSequencial main
+INFO: Ordenacao sequencial concluida.
+Tempo sequencial: 0.579 ms
+Exibicao: 1 - vetor todo | 2 - intervalo | 3 - nao exibir: [-128, -123, -115, -113, -112, -110, -93, -85, -84, -83, -83, -82, -78, -73, -68, -64, -63, -59, -57, -53, -41, -32, -27, -26, -24, -22, -4, 1, 9, 14, 21, 23, 25, 38, 49, 52, 54, 55, 65, 68, 71, 75, 75, 85, 88, 91, 92, 100, 117, 126]
+
+------------------------------------------------------------
+ 🧪 3. CENÁRIO: Comparação Direta (100.000 Elementos - Validação + Speedup)
+------------------------------------------------------------
+Quantidade de elementos (1 a 2147483647): Preenchimento: 1 - manual | 2 - aleatorio: Nov 29, 2026 3:32:48 PM br.edu.grupo10.app.Comparador main
+INFO: Executando a versao sequencial.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.app.Comparador main
+INFO: Executando a versao paralela com 15 threads ordenadoras.
+Tempo sequencial: 13.735 ms
+Tempo paralelo:   30.656 ms
+Speedup (sequencial/paralelo): 0.45x
+Validacao: os dois resultados sao identicos.
+Exibicao: 1 - vetor todo | 2 - intervalo | 3 - nao exibir: 
+------------------------------------------------------------
+ 🧪 4. CENÁRIO: Vetor Grande (1.000.000 Elementos - Exibição de Intervalo parcial [0 a 10])
+------------------------------------------------------------
+Quantidade de elementos (1 a 2147483647): Preenchimento: 1 - manual | 2 - aleatorio: Processadores disponiveis: 16
+Threads ordenadoras: 15
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Iniciando 15 threads ordenadoras para 1,000,000 elementos.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 1: 7 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 2: 4 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 3: 2 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 4: 1 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Ordenacao paralela concluida.
+Tempo paralelo: 158.227 ms
+Exibicao: 1 - vetor todo | 2 - intervalo | 3 - nao exibir: Indice inicial (0 a 999999): Indice final inclusivo (0 a 999999): [-128, -128, -128, -128, -128, -128, -128, -128, -128, -128, -128]
+
+------------------------------------------------------------
+ 🧪 5. CENÁRIO: Teste de Validação de Entrada Inválida / Erro
+------------------------------------------------------------
+Quantidade de elementos (1 a 2147483647): Entrada invalida. Informe um numero inteiro entre 1 e 2147483647.
+Quantidade de elementos (1 a 2147483647): Entrada invalida. Informe um numero inteiro entre 1 e 2147483647.
+Quantidade de elementos (1 a 2147483647): Preenchimento: 1 - manual | 2 - aleatorio: Entrada invalida. Escolha 1 ou 2.
+Preenchimento: 1 - manual | 2 - aleatorio: Elemento [0] (-128 a 127): Entrada invalida. O valor deve estar entre -128 e 127.
+Elemento [0] (-128 a 127): Elemento [1] (-128 a 127): Elemento [2] (-128 a 127): Elemento [3] (-128 a 127): Elemento [4] (-128 a 127): Elemento [5] (-128 a 127): Elemento [6] (-128 a 127): Elemento [7] (-128 a 127): Elemento [8] (-128 a 127): Elemento [9] (-128 a 127): Processadores disponiveis: 16
+Threads ordenadoras: 15
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Iniciando 15 threads ordenadoras para 10 elementos.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 1: 7 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 2: 4 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 3: 2 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Rodada de merge 4: 1 threads juntadoras.
+Nov 29, 2026 3:32:48 PM br.edu.grupo10.ordenacao.ParallelMergeSort ordenar
+INFO: Ordenacao paralela concluida.
+Tempo paralelo: 31.730 ms
+Exibicao: 1 - vetor todo | 2 - intervalo | 3 - nao exibir: [-128, 0, 1, 2, 3, 4, 5, 6, 50, 127]
+
+------------------------------------------------------------
+ 🧪 6. CENÁRIO: Benchmark Completo (100k, 1M, 10M com Mediana e Warmup)
+------------------------------------------------------------
+# data=2026-11-29T15:32:48.847740385-03:00
+# java=21.0.7+6-LTS
+# vm=OpenJDK 64-Bit Server VM
+# so=Linux 7.0.0-43-generic amd64
+# processadores=16
+# threads=15
+# heap_max_bytes=536870912
+# aquecimentos=2; repeticoes=5; seed=10; logs_durante_medicao=false
+tipo,elementos,rodada,primeiro,sequencial_ms,paralelo_ms,speedup
+amostra,100000,1,sequencial,8.146412,3.874632,2.102500
+amostra,100000,2,paralelo,8.406150,3.925425,2.141462
+amostra,100000,3,sequencial,8.414725,3.467005,2.427088
+amostra,100000,4,paralelo,8.396271,2.887797,2.907500
+amostra,100000,5,sequencial,8.365684,3.369552,2.482729
+mediana,100000,0,-,8.396271,3.467005,2.421765
+amostra,1000000,1,sequencial,94.632352,19.313385,4.899833
+amostra,1000000,2,paralelo,92.337533,22.982885,4.017665
+amostra,1000000,3,sequencial,92.184593,17.315419,5.323844
+amostra,1000000,4,paralelo,92.499739,17.646997,5.241670
+amostra,1000000,5,sequencial,92.328461,18.804235,4.909982
+mediana,1000000,0,-,92.337533,18.804235,4.910465
+amostra,10000000,1,sequencial,996.752436,146.252712,6.815275
+amostra,10000000,2,paralelo,1000.001209,155.759129,6.420177
+amostra,10000000,3,sequencial,998.629481,144.941609,6.889874
+amostra,10000000,4,paralelo,1002.660023,173.205502,5.788846
+amostra,10000000,5,sequencial,995.465627,141.387144,7.040708
+mediana,10000000,0,-,998.629481,146.252712,6.828109
+
+------------------------------------------------------------
+ 🧪 7. CENÁRIO: Teste de Capacidade Máxima de Memória (Maior Vetor)
+------------------------------------------------------------
+Estimando o maior tamanho possivel de vetor em Java...
+Alocado com sucesso: 1,000,000 elementos
+Alocado com sucesso: 1,500,000 elementos
+Alocado com sucesso: 2,250,000 elementos
+Alocado com sucesso: 3,375,000 elementos
+Alocado com sucesso: 5,062,500 elementos
+Alocado com sucesso: 7,593,750 elementos
+Alocado com sucesso: 11,390,625 elementos
+Alocado com sucesso: 17,085,936 elementos
+Alocado com sucesso: 25,628,904 elementos
+Alocado com sucesso: 38,443,356 elementos
+Alocado com sucesso: 57,665,034 elementos
+Alocado com sucesso: 86,497,551 elementos
+Alocado com sucesso: 129,746,325 elementos
+Alocado com sucesso: 194,619,486 elementos
+Falhou em 291,929,229 elementos
+
+Maior vetor que coube (aproximadamente): 194,619,486
+Memoria estimada: 185.60 MB
+Tempo total: 0.21 segundos
+
+============================================================
+ ✅ TODOS OS CENÁRIOS FORAM EXECUTADOS COM SUCESSO!
+============================================================
