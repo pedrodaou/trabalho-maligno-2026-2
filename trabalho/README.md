@@ -5,6 +5,9 @@ O codigo, os resultados experimentais e as evidencias de execucao estao incluido
 
 ## Atividade 2 — sistema distribuido completo
 
+Para a entrega solicitada pelo professor, consulte o
+[relatorio do que foi acrescentado depois da primeira entrega](docs/RELATORIO_COMPLEMENTACAO_ATIVIDADE2.md).
+
 A [documentacao da entrega final](docs/ATIVIDADE2-ETAPA2.md) descreve a consulta
 de capacidade, a divisao proporcional do vetor, a ordenacao simultanea e as
 rodadas de mergeamento remoto. A [etapa 1](docs/ATIVIDADE2-ETAPA1.md) registra
