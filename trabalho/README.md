@@ -6,7 +6,11 @@ O codigo, os resultados experimentais e as evidencias de execucao estao incluido
 ## Atividade 2 — sistema distribuido completo
 
 Para a entrega solicitada pelo professor, consulte o
-[relatorio do que foi acrescentado depois da primeira entrega](docs/RELATORIO_COMPLEMENTACAO_ATIVIDADE2.md).
+[relatorio em PDF do que foi acrescentado depois da primeira entrega](<../Relatório de Complementação - Atividade 2.pdf>).
+O PDF fica na raiz do repositorio, junto do Diario de Bordo. O texto-fonte esta
+em `docs/RELATORIO_COMPLEMENTACAO_ATIVIDADE2.md` e pode ser convertido novamente
+com `python3 scripts/gerar_relatorio_atividade2.py` (Chrome/Chromium e acesso as
+fontes Inter na primeira execucao).
 
 A [documentacao da entrega final](docs/ATIVIDADE2-ETAPA2.md) descreve a consulta
 de capacidade, a divisao proporcional do vetor, a ordenacao simultanea e as

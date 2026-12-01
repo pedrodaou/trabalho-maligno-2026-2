@@ -15,6 +15,10 @@ def main():
     arquivos = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
     itens = [(arquivo, ROOT / arquivo) for arquivo in arquivos if arquivo]
     itens.append(("bin/" + jar.name, jar))
+    relatorio = ROOT.parent / "Relatório de Complementação - Atividade 2.pdf"
+    if not relatorio.is_file():
+        raise SystemExit("Gere o PDF com python3 scripts/gerar_relatorio_atividade2.py antes de empacotar.")
+    itens.append((relatorio.name, relatorio))
     destino = ROOT / "dist" / "trabalho-maligno-2026-2.zip"
     destino.parent.mkdir(exist_ok=True)
     manifestos = []
