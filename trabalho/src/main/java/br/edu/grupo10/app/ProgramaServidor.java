@@ -13,7 +13,7 @@ public final class ProgramaServidor {
             System.err.println("Uso: ProgramaServidor <porta>");
             System.exit(1);
         }
-        try (Servidor servidor = new Servidor(Integer.parseInt(args[0]));
+        try (Servidor servidor = new Servidor(Integer.parseInt(args[0]), true);
              BufferedReader teclado = new BufferedReader(new InputStreamReader(System.in))) {
             servidor.iniciar();
             System.out.println("Servidor ouvindo na porta " + servidor.porta());
