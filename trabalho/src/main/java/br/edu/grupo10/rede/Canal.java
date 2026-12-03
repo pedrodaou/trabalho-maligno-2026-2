@@ -5,7 +5,7 @@ import java.net.Socket;
 
 /** Fronteira de serializacao compartilhada pelo cliente e pelo servidor. */
 public final class Canal implements AutoCloseable {
-    public static final int LIMITE_ELEMENTOS = 16_000_000;
+    public static final int LIMITE_ELEMENTOS = 200_000_000;
     private final ObjectOutputStream saida;
     private final ObjectInputStream entrada;
 

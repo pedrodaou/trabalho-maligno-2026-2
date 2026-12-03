@@ -107,10 +107,19 @@ O fechamento normal envia `Encerrar` a cada servidor.
 
 `DESATIVAR` fecha a escuta e a conexao ativa, interrompe a operacao local e aguarda
 todas as threads; EOF na console tambem encerra o servidor. As regras anteriores
-de 16.000.000 elementos por vetor/resultado, 5 segundos para conectar e 120
-segundos por leitura permanecem. Nao ha redistribuicao automatica apos falha.
+de 200.000.000 elementos por vetor/resultado, 5 segundos para conectar e 120
+segundos por leitura estao em vigor. O limite de elementos foi ampliado em
+03/12/2026; na entrega de 29/11 era de 16.000.000. Nao ha redistribuicao automatica apos falha.
 Se o cliente cair durante um processamento, a operacao local pode terminar antes
 de a supervisora detectar a conexao fechada; ela nao deixa uma sessao abandonada.
+
+Para executar 200 milhoes de elementos, reserve heap para os vetores, copias e
+buffers: use `java -Xmx3g` tanto no cliente quanto em cada servidor. O vetor
+original ocupa cerca de 191 MiB, mas a operacao usa varias copias simultaneas.
+Na demonstracao local com tres servidores, e preciso memoria disponivel para
+as quatro JVMs; `-Xmx3g` e o teto de cada uma, nao uma reserva inicial integral.
+Escolha preenchimento aleatorio (`2`) e nao imprima o vetor inteiro (`3`), ou
+imprima apenas um intervalo (`2`). Reinicie os processos depois de atualizar o JAR.
 
 ## Testes e evidencias
 

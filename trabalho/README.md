@@ -28,12 +28,23 @@ java -cp target/classes br.edu.grupo10.app.ProgramaCliente 127.0.0.1 5000 127.0.
 ```
 
 Digite `DESATIVAR` no terminal do servidor para encerra-lo.
+
+O cliente aceita ate **200.000.000 de elementos**. Para esse volume, execute
+cliente e servidores com `java -Xmx3g`, use preenchimento aleatorio (`2`) e
+escolha nao exibir (`3`) ou somente um intervalo (`2`). Reinicie todos os
+processos apos atualizar o JAR, para que cliente e servidores usem o novo limite.
 Para verificar a entrega:
 
 ```bash
 mvn verify
 python3 scripts/testar_distribuido.py
 python3 scripts/testar_multisservidor.py
+```
+
+O teste de grande volume e separado por exigir varios GB de memoria disponivel:
+
+```bash
+python3 scripts/testar_vetor_grande.py
 ```
 
 ## O que ja funciona

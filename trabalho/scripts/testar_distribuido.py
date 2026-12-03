@@ -27,9 +27,9 @@ def comando(classe, argumentos=(), opcoes=(), nome=None):
     return docker + ["-v", f"{ROOT}:/app:ro", "-w", "/app", "eclipse-temurin:21-jdk", *java]
 
 
-def executar(classe, argumentos=(), entrada="", opcoes=(), codigo=0):
+def executar(classe, argumentos=(), entrada="", opcoes=(), codigo=0, prazo=60):
     resultado = subprocess.run(comando(classe, argumentos, opcoes), input=entrada,
-                               text=True, cwd=ROOT, capture_output=True, timeout=60)
+                               text=True, cwd=ROOT, capture_output=True, timeout=prazo)
     assert resultado.returncode == codigo, (resultado.returncode, resultado.stdout, resultado.stderr)
     return resultado.stdout + resultado.stderr
 
@@ -106,7 +106,7 @@ def main():
                          "7\n1\n38\n27\n43\n3\n9\n82\n10\n1\n")
         conferir("[3, 9, 10, 27, 38, 43, 82]" in saida, "ordenacao manual em processos separados")
         saida = executar("ProgramaCliente", ["127.0.0.1", porta],
-                         "abc\n0\n16000001\n5\n9\n1\n-129\n127\n128\n-128\n0\n-1\n-1\n2\n-1\n0\n9\n3\n")
+                         "abc\n0\n200000001\n5\n9\n1\n-129\n127\n128\n-128\n0\n-1\n-1\n2\n-1\n0\n9\n3\n")
         conferir("[-128, -1, -1, 0]" in saida and saida.count("Entrada invalida") >= 7,
                  "validacao de tamanho, byte, modo e intervalo; limites e repetidos")
         saida = executar("ProgramaCliente", ["127.0.0.1", porta], "50000\n2\n1\n")
